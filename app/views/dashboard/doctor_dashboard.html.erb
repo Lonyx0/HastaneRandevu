@@ -1,0 +1,16 @@
+<h1>Doctor Dashboard</h1>
+<p>Welcome, Dr. <%= @doctor.user.email if @doctor %></p>
+
+<h2>Your Appointments</h2>
+<% if @appointments.any? %>
+  <ul>
+    <% @appointments.each do |appointment| %>
+      <li>
+        <%= appointment.appointment_time.strftime("%B %d, %Y %H:%M") %> - 
+        Patient: <%= appointment.patient.user.email %>
+      </li>
+    <% end %>
+  </ul>
+<% else %>
+  <p>No appointments scheduled.</p>
+<% end %>

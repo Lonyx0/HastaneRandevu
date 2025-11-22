@@ -1,0 +1,13 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  doctor: one
+  patient: one
+  appointment_time: 2025-11-22 23:16:10
+  status: 1
+
+two:
+  doctor: two
+  patient: two
+  appointment_time: 2025-11-22 23:16:10
+  status: 1

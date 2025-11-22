@@ -1,0 +1,23 @@
+<h1>Book Appointment with Dr. <%= @doctor.user.email %></h1>
+
+<%= form_with model: @appointment, url: appointments_path(doctor_id: @doctor.id), local: true do |form| %>
+  <% if @appointment.errors.any? %>
+    <div id="error_explanation">
+      <h2><%= pluralize(@appointment.errors.count, "error") %> prohibited this appointment from being saved:</h2>
+      <ul>
+        <% @appointment.errors.full_messages.each do |message| %>
+          <li><%= message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div class="field">
+    <%= form.label :appointment_time %>
+    <%= form.datetime_select :appointment_time %>
+  </div>
+
+  <div class="actions">
+    <%= form.submit "Book Appointment" %>
+  </div>
+<% end %>

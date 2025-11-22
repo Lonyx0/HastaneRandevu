@@ -1,0 +1,13 @@
+<h1>Admin Dashboard</h1>
+<p>Welcome, Admin.</p>
+
+<div class="stats">
+  <p>Total Doctors: <%= @total_doctors %></p>
+  <p>Total Patients: <%= @total_patients %></p>
+  <p>Total Appointments: <%= @total_appointments %></p>
+</div>
+
+<ul>
+  <li><%= link_to "Manage Doctors", doctors_path %></li>
+  <li><%= link_to "View All Appointments", appointments_path %></li>
+</ul>

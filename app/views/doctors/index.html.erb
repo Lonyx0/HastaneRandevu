@@ -1,0 +1,9 @@
+<h1>Doctors</h1>
+<ul>
+  <% @doctors.each do |doctor| %>
+    <li>
+      <strong><%= doctor.user.email %></strong> - <%= doctor.specialty %>
+      <%= link_to "View Details", doctor_path(doctor) %>
+    </li>
+  <% end %>
+</ul>
